@@ -1,0 +1,8 @@
+name: mac15
+on:
+  workflow_dispatch:
+jobs:
+  t:
+    runs-on: macos-15
+    steps:
+      - run: uname -a; xcodebuild -version
